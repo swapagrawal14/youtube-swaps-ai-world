@@ -1,0 +1,44 @@
+# The engine (swapagrawal14/video-director-skill) is cloned here by scripts/setup.sh. Never commit it.
+engine/
+
+# Renders, audio and intermediates: large, regenerated, or private
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.passport.json
+chunks/
+vo/
+shots/
+storyboard/
+motion/
+sfx/
+v1_backup/
+v2_backup/
+*_backup/
+motion.json
+video_only.*
+final_audio.*
+music.*
+vo_timeline.*
+
+# Uncut generated art (big). img/ holds the cut-outs that are committed
+episodes/*/raw/*
+!episodes/*/raw/.gitkeep
+
+# Secrets and local env
+.env
+.env.*
+*.key
+secrets*
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Never SVG in this repo (raster only)
+*.svg

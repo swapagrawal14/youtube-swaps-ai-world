@@ -1,0 +1,40 @@
+Swap's AI World: licensing
+Copyright (c) 2026 Dr. Swapnil Agrawal
+
+This repository has two parts with different terms.
+
+1. CODE: MIT License
+   Applies to source code and scripts only: files ending in .py and .sh, and the
+   machine-readable project/plan files (.json, .ass) as code.
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. ART, BRAND AND CONTENT: (c) Dr. Swapnil Agrawal. All rights reserved.
+   Applies to everything that is not code, including: all images (PNG, JPG,
+   WebP, GIF) such as episode art in episodes/*/img/, covers, contact sheets,
+   brand/frames/ and assets/; the brand guide (brand/), the channel brief
+   (AGENTS.md), topic bank, templates, scripts/voiceover text, fact lists, upload
+   packages, the channel name "Swap's AI World", and the videos made from them.
+   No licence is granted to copy, reuse, redistribute or adapt these, or to use
+   them to make content for any other channel, without written permission from
+   Dr. Swapnil Agrawal.
+
+The video engine this repo depends on (github.com/swapagrawal14/video-director-skill)
+is a separate repository under its own licence and is not included here. Fonts
+come with that engine under the SIL Open Font License 1.1.

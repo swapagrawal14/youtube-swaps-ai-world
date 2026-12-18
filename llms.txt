@@ -1,0 +1,21 @@
+# Swap's AI World (YouTube @swap_agrawal)
+
+> Studio repo for Dr. Swapnil Agrawal's YouTube channel: whiteboard explainer Shorts that decode the hidden psychology, secret algorithms, and AI mechanics behind the apps you use every day. Any coding agent can make on-brand videos from it. The animation engine is a separate repo (swapagrawal14/video-director-skill), cloned into ./engine by scripts/setup.sh.
+
+## Start here
+- [AGENTS.md](AGENTS.md): the full channel brief, pipeline, hard rules and the self-check. Read first.
+- [brand/BRAND.md](brand/BRAND.md): palette, fonts, caption style, Shorts safe zones.
+- [topics/TOPICS.md](topics/TOPICS.md): topic bank with status and next suggested topic.
+
+## Templates
+- [templates/SCRIPT.md](templates/SCRIPT.md): 60 s script, timed 0-2 / 2-45 / 45-55 / 55-60
+- [templates/FACTS.md](templates/FACTS.md): every claim with a source
+- [templates/UPLOAD.md](templates/UPLOAD.md): cover, title, description, tags, pinned comment, upload time
+- [templates/LOOK_SHEET.md](templates/LOOK_SHEET.md): per-video palette and visual idea
+- [templates/STORYBOARD_REVIEW.md](templates/STORYBOARD_REVIEW.md): self-review checklist for storyboard stills
+
+## Worked example
+- [episodes/001-why-you-cant-stop-scrolling/README.md](episodes/001-why-you-cant-stop-scrolling/README.md): Short #1, how it was made and lessons learned
+
+## Engine
+- https://github.com/swapagrawal14/video-director-skill (read its AGENTS.md)
