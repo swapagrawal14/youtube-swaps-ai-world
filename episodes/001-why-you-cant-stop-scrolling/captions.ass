@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: karaoke-sweep,Fredoka,96,&H001C4AFF,&H00FFFFFF,&H00111111,&H00000000,1,0,0,0,100,100,1,0,1,9,0,2,100,100,395,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:01.23,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}Every {\k8}{\kf16}time {\kf8}you {\k7}{\kf17}pull {\k8}{\kf16}down
+Dialogue: 0,0:00:01.23,0:00:02.18,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf8}to {\k2}{\kf70}refresh,
+Dialogue: 0,0:00:02.19,0:00:03.63,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}you're {\kf32}pulling {\kf8}a {\kf40}slot {\k1}{\kf39}machine
+Dialogue: 0,0:00:03.63,0:00:04.26,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf48}lever.
+Dialogue: 0,0:00:04.53,0:00:05.57,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf80}Psychologist {\k0}{\kf24}B.
+Dialogue: 0,0:00:05.57,0:00:05.81,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}F.
+Dialogue: 0,0:00:05.81,0:00:08.12,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf40}Skinner {\k10}{\kf38}tested {\k0}{\kf24}this {\k8}{\kf16}on {\k8}{\kf72}pigeons.
+Dialogue: 0,0:00:08.39,0:00:09.43,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}When {\kf32}food {\kf24}came {\k3}{\kf13}on {\kf8}a
+Dialogue: 0,0:00:09.43,0:00:10.32,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf40}fixed {\kf48}count,
+Dialogue: 0,0:00:10.32,0:00:12.30,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf23}they {\k1}{\kf47}paused {\kf32}after {\kf24}each {\k2}{\kf54}reward.
+Dialogue: 0,0:00:12.63,0:00:14.24,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf16}When {\kf16}it {\kf24}came {\kf104}unpredictably,
+Dialogue: 0,0:00:14.24,0:00:16.22,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf23}they {\kf32}pecked {\kf48}fast {\k8}{\kf8}and {\kf64}steady,
+Dialogue: 0,0:00:16.23,0:00:17.91,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf16}and {\kf32}kept {\kf48}pecking {\k1}{\kf47}long {\kf24}after
+Dialogue: 0,0:00:17.91,0:00:18.94,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf8}the {\kf24}food {\k0}{\kf56}stopped.
+Dialogue: 0,0:00:19.21,0:00:20.25,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf16}Your {\k4}{\kf36}feed {\kf32}runs {\kf8}on {\kf8}the
+Dialogue: 0,0:00:20.25,0:00:21.13,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf32}same {\k1}{\kf47}trick.
+Dialogue: 0,0:00:21.13,0:00:22.80,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf32}Most {\k6}{\kf34}posts {\k2}{\kf14}are {\kf64}boring.
+Dialogue: 0,0:00:22.86,0:00:24.09,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf35}Then {\kf16}one {\k1}{\kf15}is {\kf48}gold.
+Dialogue: 0,0:00:24.09,0:00:25.42,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf23}You {\k0}{\kf32}never {\kf16}know {\k0}{\kf24}which {\kf32}swipe
+Dialogue: 0,0:00:25.42,0:00:26.06,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf59}pays,
+Dialogue: 0,0:00:26.06,0:00:27.28,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf11}so {\k8}{\kf8}you {\kf24}keep {\kf56}swiping.
+Dialogue: 0,0:00:27.55,0:00:29.30,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf32}Then {\kf32}came {\k5}{\kf51}infinite {\kf48}scroll,
+Dialogue: 0,0:00:29.30,0:00:31.39,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf41}widely {\k7}{\kf57}credited {\kf8}to {\k7}{\kf57}designer {\k8}{\kf24}Aza
+Dialogue: 0,0:00:31.39,0:00:33.30,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf55}Raskin {\kf16}in {\kf16}two {\k1}{\kf39}thousand {\kf48}six.
+Dialogue: 0,0:00:33.47,0:00:35.19,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf32}New {\kf48}posts {\k7}{\kf25}load {\k8}{\kf32}before {\kf8}you
+Dialogue: 0,0:00:35.19,0:00:36.58,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf28}ever {\k0}{\kf24}reach {\k7}{\kf9}the {\kf56}bottom.
+Dialogue: 0,0:00:36.85,0:00:38.56,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}No {\kf48}bottom {\kf32}means {\k8}{\kf16}no {\k0}{\kf40}natural
+Dialogue: 0,0:00:38.56,0:00:39.58,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf29}moment {\kf8}to {\k2}{\kf54}stop.
+Dialogue: 0,0:00:39.58,0:00:41.01,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf55}Raskin {\kf16}has {\kf32}since {\kf24}said {\k3}{\kf13}he
+Dialogue: 0,0:00:41.01,0:00:42.52,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf32}feels {\k4}{\kf36}guilty {\kf32}about {\kf32}it.
+Dialogue: 0,0:00:42.79,0:00:44.14,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}So {\k8}{\kf16}put {\k7}{\kf9}the {\kf40}stopping {\k3}{\kf21}point
+Dialogue: 0,0:00:44.14,0:00:44.78,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf49}back.
+Dialogue: 0,0:00:44.78,0:00:46.23,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf41}Decide {\kf16}what {\kf8}you {\kf32}came {\kf40}for,
+Dialogue: 0,0:00:46.23,0:00:47.22,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf24}set {\kf8}a {\kf56}timer,
+Dialogue: 0,0:00:47.22,0:00:48.31,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf21}and {\kf32}close {\k5}{\kf11}the {\kf24}app {\kf16}when
+Dialogue: 0,0:00:48.31,0:00:49.26,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf16}it {\kf64}rings.
+Dialogue: 0,0:00:49.53,0:00:51.56,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf40}Next {\kf40}time: {\k19}{\kf29}why {\kf32}one {\k3}{\kf37}tiny
+Dialogue: 0,0:00:51.56,0:00:53.05,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf29}red {\k0}{\kf40}dot {\k0}{\kf16}is {\k6}{\kf26}so {\k0}{\kf32}hard
+Dialogue: 0,0:00:53.05,0:00:54.00,karaoke-sweep,,0,0,0,,{\fad(120,80)}{\kf16}to {\kf64}ignore.

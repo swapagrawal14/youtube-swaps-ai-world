@@ -1,0 +1,268 @@
+{
+ "fps": 24,
+ "engine": "handdrawn whiteboard-pro (DrawOn.pro ink-then-colour + photographic marker hand) + cut-outs/state edits, full-colour raster art",
+ "shots": [
+  {
+   "id": "s00_hook",
+   "t": [
+    0.0,
+    4.37
+   ],
+   "method": "object_cutouts",
+   "drawings": [
+    "img/phone_feed.png",
+    "img/phone_slot.png",
+    "img/lever.png",
+    "img/reel_strip.png",
+    "img/hand_thumb.png"
+   ],
+   "objects": [
+    {
+     "what": "thumb (hand behind the phone, thumb layer in front)",
+     "how": "slides in, drags the feed down 150 px on 'pull down to refresh' (feed content shifts, refresh spinner turns in the gap), springs back, hand slides out and fades"
+    },
+    {
+     "what": "phone -> slot machine",
+     "how": "state edit feed -> slot machine (same canvas) on \"you're\": 0.24 s cross-dissolve + squash-and-stretch pop"
+    },
+    {
+     "what": "lever",
+     "how": "grows out of the cabinet with overshoot, yanks 58 deg about its hinge hub on 'lever', springs back with a wobble"
+    },
+    {
+     "what": "reels",
+     "how": "three reel strips scroll inside the measured reel windows with motion blur, stop one after another with a bounce on the red-orange star"
+    }
+   ],
+   "camera": "small push toward the lever on the yank, title and caption band kept clear",
+   "action": "Hook: hand inks and colours a phone with a social feed; a real thumb PULLS the feed down (refresh spinner, pull-whoosh), the phone TRANSFORMS into a casino slot machine with a light-bulb marquee, a chrome lever grows and YANKS down, three reels SPIN and land on the red-orange star (reel rattle, clunks)"
+  },
+  {
+   "id": "s01_skinner",
+   "t": [
+    4.37,
+    8.23
+   ],
+   "method": "state_edits",
+   "drawings": [
+    "img/skinner_box.png",
+    "img/pigeon_up.png",
+    "img/pigeon_peck.png",
+    "img/seed.png"
+   ],
+   "objects": [
+    {
+     "what": "pigeon",
+     "how": "key poses on the feet pivot: anticipation rock-back -> forward lunge (tipped 13 deg, squash) at the red key on 'tested' x2 and 'pigeons'; then head-down eat pose x2; breathing idle between"
+    },
+    {
+     "what": "pecking key",
+     "how": "lights up (glow) on each peck"
+    },
+    {
+     "what": "grain",
+     "how": "drops into the tray after the third peck"
+    }
+   ],
+   "acting": "lunge on 'tested', 'tested'+0.5 s, 'pigeons'; eat after 'pigeons'",
+   "camera": "slow push into the box, whip-pan in from the hook",
+   "action": "Hand draws a full-colour Skinner box (glass front, red pecking key, food hopper, control panel); a pigeon is drawn inside, LUNGES at the key three times (key lights up, peck ticks), grain drops into the tray and it dips to EAT; title SKINNER BOX slams on"
+  },
+  {
+   "id": "s02_schedules",
+   "t": [
+    8.23,
+    19.05
+   ],
+   "method": "state_edits",
+   "drawings": [
+    "img/key_panel.png",
+    "img/pigeon_up.png",
+    "img/pigeon_peck.png",
+    "img/pigeon_content.png",
+    "img/pigeon_frantic.png",
+    "img/seed.png",
+    "img/mark_ring.png",
+    "img/mark_x.png"
+   ],
+   "objects": [
+    {
+     "what": "top pigeon (fixed count)",
+     "how": "5 lunges at the key (key glows), grain drops in the tray, 2 eat dips, then the eyes-closed content pose with a slow breath for ~1.1 s ('pause...'), repeating; black tally grows in fives"
+    },
+    {
+     "what": "bottom pigeon (random)",
+     "how": "lunges every 0.26 s, grain at 5 random moments; turns wide-eyed frantic from 'kept'; keeps lunging after the food stops; red tally races"
+    },
+    {
+     "what": "ring + X",
+     "how": "red-orange ring drawn round the frantic pigeon on 'kept pecking', X over the empty tray on 'stopped'"
+    }
+   ],
+   "acting": "fixed pigeon: peck x5 -> eat -> content pause; random pigeon: non-stop lunges, frantic face from 'kept'",
+   "camera": "push on the top row on 'fixed', tilt down to the bottom row on 'unpredictably', push in on 'kept'",
+   "action": "Two rows, each a pigeon at a pecking-key panel: top pigeon pecks 5 times, grain drops, it eats and RESTS eyes closed (pause), tally grows in fives; bottom pigeon on random grain LUNGES non-stop, turns wide-eyed and frantic, red tally races; red ring circles it on 'kept pecking', red X over the empty tray on 'stopped' (rapid ticks)"
+  },
+  {
+   "id": "s03_feed",
+   "t": [
+    19.05,
+    27.39
+   ],
+   "method": "object_cutouts",
+   "drawings": [
+    "img/phone_blank.png",
+    "img/post_meh1.png",
+    "img/post_meh2.png",
+    "img/post_meh3.png",
+    "img/post_meh4.png",
+    "img/post_meh5.png",
+    "img/post_meh6.png",
+    "img/post_gold.png",
+    "img/hand_thumb.png",
+    "img/pigeon_frantic.png",
+    "img/pigeon_peck.png"
+   ],
+   "objects": [
+    {
+     "what": "mini pigeon",
+     "how": "the frantic pigeon from beat 3 shrinks to the top-left corner (transition by transformation) and pecks on every swipe"
+    },
+    {
+     "what": "post cards",
+     "how": "slide up inside the screen on every swipe (eased), dull grey posts; the gold trophy post lands on 'gold' and glows"
+    },
+    {
+     "what": "thumb",
+     "how": "flicks up 150 px on each swipe, hand stays holding the phone"
+    }
+   ],
+   "acting": "mini pigeon pecks in sync with each swipe",
+   "camera": "tilt down from beat 3, nudge-in on 'gold'",
+   "action": "The frantic pigeon SHRINKS into the corner ('same trick') and pecks in sync with every swipe; hand draws a phone, a thumb SWIPES the feed up again and again, dull grey posts slide past ('boring...'), a gold trophy post lands and glows (ding, 'GOLD!'), swiping continues ('keep swiping')"
+  },
+  {
+   "id": "s04_infinite",
+   "t": [
+    27.39,
+    36.69
+   ],
+   "method": "object_cutouts",
+   "drawings": [
+    "img/scroll_paper.png",
+    "img/post_col1.png",
+    "img/post_col2.png",
+    "img/post_col3.png",
+    "img/post_col4.png",
+    "img/post_col5.png",
+    "img/post_col6.png",
+    "img/designer_proud.png"
+   ],
+   "objects": [
+    {
+     "what": "paper scroll",
+     "how": "hand draws the roll and sheet; colourful posts pop onto the sheet one by one; from 'new posts load' the sheet grows downward 330 px/s and new posts pop in at its bottom"
+    },
+    {
+     "what": "designer",
+     "how": "drawn at a CRT desk, proud grin; small pop on 'Aza', breathing idle"
+    },
+    {
+     "what": "labels",
+     "how": "'2006' (red-orange) and 'the designer' hand-lettered on the words"
+    }
+   ],
+   "acting": "designer proud pop on 'Aza Raskin'",
+   "camera": "tilt down chasing the bottom of the growing sheet",
+   "action": "Tilt to a paper scroll with a wooden roll: hand draws it, colourful posts pop onto the hanging sheet; a 2006 designer at a CRT desk is drawn, grinning proudly ('2006', 'the designer'); on 'new posts load' the sheet keeps GROWING downward with new posts popping in faster than the camera can chase it (unroll, pops)"
+  },
+  {
+   "id": "s05_no_stop",
+   "t": [
+    36.69,
+    42.63
+   ],
+   "method": "state_edits",
+   "drawings": [
+    "img/designer_proud.png",
+    "img/designer_guilty.png",
+    "img/stop_line.png",
+    "img/scroll_paper.png"
+   ],
+   "objects": [
+    {
+     "what": "stop line",
+     "how": "dashed STOP line with a flag drawn across the sheet on 'no bottom', rubbed out as the sheet grows through it on 'stop'"
+    },
+    {
+     "what": "designer",
+     "how": "state edit proud -> guilty (hand on forehead, sweat drop) on 'guilty', squash pop"
+    }
+   ],
+   "acting": "designer: proud -> guilty on 'guilty'",
+   "camera": "keep chasing, then tilt back up to the designer on 'Raskin'",
+   "action": "Camera keeps chasing the bottom: 'NO BOTTOM'; a dashed STOP line with a flag is drawn across the sheet and then RUBBED OUT as the sheet grows through it (eraser scrub); camera tilts back up and the designer turns GUILTY (hand on forehead, sweat drop, squash pop)"
+  },
+  {
+   "id": "s06_try_this",
+   "t": [
+    42.63,
+    49.37
+   ],
+   "method": "state_edits",
+   "drawings": [
+    "img/alarm.png",
+    "img/alarm_ring.png",
+    "img/phone_feed.png",
+    "img/phone_off.png",
+    "img/mark_tick.png"
+   ],
+   "objects": [
+    {
+     "what": "alarm clock",
+     "how": "ticks (wobble), then rings: shakes and hops (state edit) before 'close'"
+    },
+    {
+     "what": "phone",
+     "how": "buzzes with the feed, then state edit -> screen off with a squash and a white flash on 'rings'"
+    },
+    {
+     "what": "steps",
+     "how": "three short lines hand-lettered on the VO words, red tick drawn on step 1"
+    }
+   ],
+   "camera": "whip-pan in, slow push on 'close'",
+   "action": "Takeaway: 'TRY THIS' slams; three short steps are hand-lettered with a red tick on step 1; a buzzing phone and a teal twin-bell alarm clock are drawn; the clock TICKS, then RINGS and hops (bell), the phone SWITCHES OFF to a black screen (click, flash)"
+  },
+  {
+   "id": "s07_tease_end",
+   "t": [
+    49.37,
+    56.51
+   ],
+   "method": "object_cutouts",
+   "drawings": [
+    "img/app_dot.png",
+    "img/hand_reach.png",
+    "img/pigeon_content.png",
+    "img/pigeon_peck.png"
+   ],
+   "objects": [
+    {
+     "what": "red badge",
+     "how": "swells 1.35x with overshoot on 'red dot' and pulses"
+    },
+    {
+     "what": "hand",
+     "how": "reaches in from the right to tap the badge on 'hard to ignore', cut to the end card"
+    },
+    {
+     "what": "end card",
+     "how": "'Dr. Swapnil Agrawal' and \"Swap's AI World\" hand-written; the pigeon is drawn, rests content and pecks once"
+    }
+   ],
+   "camera": "push on the badge",
+   "action": "Tease: hand draws a teal app icon; its red-orange notification badge SWELLS and pulses, a hand REACHES in to tap it, cut; end card: 'Dr. Swapnil Agrawal', \"Swap's AI World\" written on while the pigeon sits content and pecks once"
+  }
+ ]
+}

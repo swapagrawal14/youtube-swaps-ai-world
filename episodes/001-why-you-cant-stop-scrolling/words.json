@@ -1,0 +1,742 @@
+[
+{
+"word": "Every",
+"start": 0.19,
+"end": 0.43
+},
+{
+"word": "time",
+"start": 0.507,
+"end": 0.67
+},
+{
+"word": "you",
+"start": 0.67,
+"end": 0.75
+},
+{
+"word": "pull",
+"start": 0.819,
+"end": 0.99
+},
+{
+"word": "down",
+"start": 1.068,
+"end": 1.23
+},
+{
+"word": "to",
+"start": 1.23,
+"end": 1.31
+},
+{
+"word": "refresh,",
+"start": 1.334,
+"end": 2.03
+},
+{
+"word": "you're",
+"start": 2.187,
+"end": 2.43
+},
+{
+"word": "pulling",
+"start": 2.43,
+"end": 2.75
+},
+{
+"word": "a",
+"start": 2.75,
+"end": 2.83
+},
+{
+"word": "slot",
+"start": 2.83,
+"end": 3.23
+},
+{
+"word": "machine",
+"start": 3.236,
+"end": 3.63
+},
+{
+"word": "lever.",
+"start": 3.63,
+"end": 4.11
+},
+{
+"word": "Psychologist",
+"start": 4.53,
+"end": 5.33
+},
+{
+"word": "B.",
+"start": 5.334,
+"end": 5.57
+},
+{
+"word": "F.",
+"start": 5.57,
+"end": 5.81
+},
+{
+"word": "Skinner",
+"start": 5.81,
+"end": 6.21
+},
+{
+"word": "tested",
+"start": 6.306,
+"end": 6.69
+},
+{
+"word": "this",
+"start": 6.694,
+"end": 6.93
+},
+{
+"word": "on",
+"start": 7.01,
+"end": 7.17
+},
+{
+"word": "pigeons.",
+"start": 7.25,
+"end": 7.97
+},
+{
+"word": "When",
+"start": 8.39,
+"end": 8.63
+},
+{
+"word": "food",
+"start": 8.63,
+"end": 8.95
+},
+{
+"word": "came",
+"start": 8.95,
+"end": 9.19
+},
+{
+"word": "on",
+"start": 9.215,
+"end": 9.35
+},
+{
+"word": "a",
+"start": 9.35,
+"end": 9.43
+},
+{
+"word": "fixed",
+"start": 9.43,
+"end": 9.83
+},
+{
+"word": "count,",
+"start": 9.83,
+"end": 10.31
+},
+{
+"word": "they",
+"start": 10.318,
+"end": 10.55
+},
+{
+"word": "paused",
+"start": 10.561,
+"end": 11.03
+},
+{
+"word": "after",
+"start": 11.03,
+"end": 11.35
+},
+{
+"word": "each",
+"start": 11.35,
+"end": 11.59
+},
+{
+"word": "reward.",
+"start": 11.609,
+"end": 12.15
+},
+{
+"word": "When",
+"start": 12.63,
+"end": 12.79
+},
+{
+"word": "it",
+"start": 12.79,
+"end": 12.95
+},
+{
+"word": "came",
+"start": 12.95,
+"end": 13.19
+},
+{
+"word": "unpredictably,",
+"start": 13.19,
+"end": 14.23
+},
+{
+"word": "they",
+"start": 14.244,
+"end": 14.47
+},
+{
+"word": "pecked",
+"start": 14.47,
+"end": 14.79
+},
+{
+"word": "fast",
+"start": 14.79,
+"end": 15.27
+},
+{
+"word": "and",
+"start": 15.348,
+"end": 15.43
+},
+{
+"word": "steady,",
+"start": 15.43,
+"end": 16.07
+},
+{
+"word": "and",
+"start": 16.225,
+"end": 16.39
+},
+{
+"word": "kept",
+"start": 16.39,
+"end": 16.71
+},
+{
+"word": "pecking",
+"start": 16.71,
+"end": 17.19
+},
+{
+"word": "long",
+"start": 17.204,
+"end": 17.67
+},
+{
+"word": "after",
+"start": 17.67,
+"end": 17.91
+},
+{
+"word": "the",
+"start": 17.91,
+"end": 17.99
+},
+{
+"word": "food",
+"start": 17.99,
+"end": 18.23
+},
+{
+"word": "stopped.",
+"start": 18.232,
+"end": 18.79
+},
+{
+"word": "Your",
+"start": 19.21,
+"end": 19.37
+},
+{
+"word": "feed",
+"start": 19.413,
+"end": 19.77
+},
+{
+"word": "runs",
+"start": 19.77,
+"end": 20.09
+},
+{
+"word": "on",
+"start": 20.09,
+"end": 20.17
+},
+{
+"word": "the",
+"start": 20.17,
+"end": 20.25
+},
+{
+"word": "same",
+"start": 20.25,
+"end": 20.57
+},
+{
+"word": "trick.",
+"start": 20.576,
+"end": 21.05
+},
+{
+"word": "Most",
+"start": 21.127,
+"end": 21.45
+},
+{
+"word": "posts",
+"start": 21.509,
+"end": 21.85
+},
+{
+"word": "are",
+"start": 21.875,
+"end": 22.01
+},
+{
+"word": "boring.",
+"start": 22.01,
+"end": 22.65
+},
+{
+"word": "Then",
+"start": 22.865,
+"end": 23.21
+},
+{
+"word": "one",
+"start": 23.21,
+"end": 23.37
+},
+{
+"word": "is",
+"start": 23.378,
+"end": 23.53
+},
+{
+"word": "gold.",
+"start": 23.53,
+"end": 24.01
+},
+{
+"word": "You",
+"start": 24.095,
+"end": 24.33
+},
+{
+"word": "never",
+"start": 24.334,
+"end": 24.65
+},
+{
+"word": "know",
+"start": 24.65,
+"end": 24.81
+},
+{
+"word": "which",
+"start": 24.812,
+"end": 25.05
+},
+{
+"word": "swipe",
+"start": 25.05,
+"end": 25.37
+},
+{
+"word": "pays,",
+"start": 25.423,
+"end": 26.01
+},
+{
+"word": "so",
+"start": 26.061,
+"end": 26.17
+},
+{
+"word": "you",
+"start": 26.249,
+"end": 26.33
+},
+{
+"word": "keep",
+"start": 26.33,
+"end": 26.57
+},
+{
+"word": "swiping.",
+"start": 26.57,
+"end": 27.13
+},
+{
+"word": "Then",
+"start": 27.55,
+"end": 27.87
+},
+{
+"word": "came",
+"start": 27.87,
+"end": 28.19
+},
+{
+"word": "infinite",
+"start": 28.24,
+"end": 28.75
+},
+{
+"word": "scroll,",
+"start": 28.75,
+"end": 29.23
+},
+{
+"word": "widely",
+"start": 29.305,
+"end": 29.71
+},
+{
+"word": "credited",
+"start": 29.78,
+"end": 30.35
+},
+{
+"word": "to",
+"start": 30.35,
+"end": 30.43
+},
+{
+"word": "designer",
+"start": 30.499,
+"end": 31.07
+},
+{
+"word": "Aza",
+"start": 31.151,
+"end": 31.39
+},
+{
+"word": "Raskin",
+"start": 31.395,
+"end": 31.95
+},
+{
+"word": "in",
+"start": 31.95,
+"end": 32.11
+},
+{
+"word": "two",
+"start": 32.11,
+"end": 32.27
+},
+{
+"word": "thousand",
+"start": 32.281,
+"end": 32.67
+},
+{
+"word": "six.",
+"start": 32.67,
+"end": 33.15
+},
+{
+"word": "New",
+"start": 33.47,
+"end": 33.79
+},
+{
+"word": "posts",
+"start": 33.79,
+"end": 34.27
+},
+{
+"word": "load",
+"start": 34.34,
+"end": 34.59
+},
+{
+"word": "before",
+"start": 34.67,
+"end": 34.99
+},
+{
+"word": "you",
+"start": 34.99,
+"end": 35.07
+},
+{
+"word": "ever",
+"start": 35.189,
+"end": 35.47
+},
+{
+"word": "reach",
+"start": 35.471,
+"end": 35.71
+},
+{
+"word": "the",
+"start": 35.785,
+"end": 35.87
+},
+{
+"word": "bottom.",
+"start": 35.87,
+"end": 36.43
+},
+{
+"word": "No",
+"start": 36.85,
+"end": 37.09
+},
+{
+"word": "bottom",
+"start": 37.09,
+"end": 37.57
+},
+{
+"word": "means",
+"start": 37.57,
+"end": 37.89
+},
+{
+"word": "no",
+"start": 37.97,
+"end": 38.13
+},
+{
+"word": "natural",
+"start": 38.131,
+"end": 38.53
+},
+{
+"word": "moment",
+"start": 38.565,
+"end": 38.85
+},
+{
+"word": "to",
+"start": 38.85,
+"end": 38.93
+},
+{
+"word": "stop.",
+"start": 38.949,
+"end": 39.49
+},
+{
+"word": "Raskin",
+"start": 39.584,
+"end": 40.13
+},
+{
+"word": "has",
+"start": 40.13,
+"end": 40.29
+},
+{
+"word": "since",
+"start": 40.29,
+"end": 40.61
+},
+{
+"word": "said",
+"start": 40.61,
+"end": 40.85
+},
+{
+"word": "he",
+"start": 40.876,
+"end": 41.01
+},
+{
+"word": "feels",
+"start": 41.01,
+"end": 41.33
+},
+{
+"word": "guilty",
+"start": 41.373,
+"end": 41.73
+},
+{
+"word": "about",
+"start": 41.73,
+"end": 42.05
+},
+{
+"word": "it.",
+"start": 42.05,
+"end": 42.37
+},
+{
+"word": "So",
+"start": 42.79,
+"end": 43.03
+},
+{
+"word": "put",
+"start": 43.108,
+"end": 43.27
+},
+{
+"word": "the",
+"start": 43.345,
+"end": 43.43
+},
+{
+"word": "stopping",
+"start": 43.43,
+"end": 43.83
+},
+{
+"word": "point",
+"start": 43.86,
+"end": 44.07
+},
+{
+"word": "back.",
+"start": 44.144,
+"end": 44.63
+},
+{
+"word": "Decide",
+"start": 44.783,
+"end": 45.19
+},
+{
+"word": "what",
+"start": 45.19,
+"end": 45.35
+},
+{
+"word": "you",
+"start": 45.35,
+"end": 45.43
+},
+{
+"word": "came",
+"start": 45.43,
+"end": 45.75
+},
+{
+"word": "for,",
+"start": 45.75,
+"end": 46.15
+},
+{
+"word": "set",
+"start": 46.231,
+"end": 46.47
+},
+{
+"word": "a",
+"start": 46.47,
+"end": 46.55
+},
+{
+"word": "timer,",
+"start": 46.55,
+"end": 47.11
+},
+{
+"word": "and",
+"start": 47.224,
+"end": 47.43
+},
+{
+"word": "close",
+"start": 47.43,
+"end": 47.75
+},
+{
+"word": "the",
+"start": 47.796,
+"end": 47.91
+},
+{
+"word": "app",
+"start": 47.91,
+"end": 48.15
+},
+{
+"word": "when",
+"start": 48.15,
+"end": 48.31
+},
+{
+"word": "it",
+"start": 48.31,
+"end": 48.47
+},
+{
+"word": "rings.",
+"start": 48.47,
+"end": 49.11
+},
+{
+"word": "Next",
+"start": 49.53,
+"end": 49.93
+},
+{
+"word": "time:",
+"start": 49.93,
+"end": 50.33
+},
+{
+"word": "why",
+"start": 50.523,
+"end": 50.81
+},
+{
+"word": "one",
+"start": 50.81,
+"end": 51.13
+},
+{
+"word": "tiny",
+"start": 51.165,
+"end": 51.53
+},
+{
+"word": "red",
+"start": 51.565,
+"end": 51.85
+},
+{
+"word": "dot",
+"start": 51.853,
+"end": 52.25
+},
+{
+"word": "is",
+"start": 52.251,
+"end": 52.41
+},
+{
+"word": "so",
+"start": 52.465,
+"end": 52.73
+},
+{
+"word": "hard",
+"start": 52.731,
+"end": 53.05
+},
+{
+"word": "to",
+"start": 53.05,
+"end": 53.21
+},
+{
+"word": "ignore.",
+"start": 53.21,
+"end": 53.85
+}
+]
